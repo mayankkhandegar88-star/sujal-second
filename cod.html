@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.div1{
+    position: relative;
+    width: 400px;
+}
+
+.div1 img{
+    width: 100%;
+    height: 400px;
+    display: block;
+}
+
+.gradient{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+
+    background: linear-gradient(
+        to top,
+        rgb(101, 3, 80),
+        rgba(3, 1, 19, 0)
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="div1">
+    <img src="masroom.png" alt="">
+    
+    <div class="gradient">
+        Hello
+    </div>
+</div>
+
+</body>
+</html>

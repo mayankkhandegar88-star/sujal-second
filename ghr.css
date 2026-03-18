@@ -1,0 +1,122 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#2B2B2B;
+    color:white;
+    
+}
+
+/* Main Container */
+.main{
+    width:90%;
+    margin:auto;
+    
+}
+
+/* ================= HEADER ================= */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+.header i{
+    margin-right:8px;
+}
+
+.nav a{
+    text-decoration:none;
+    color:white;
+    margin:0 15px;
+    font-size:14px;
+}
+
+.btn{
+    background:#A259FF;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* ================= HERO SECTION ================= */
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:80px;
+}
+
+/* Left text */
+.hero-text{
+    width:50%;
+}
+
+.hero-text h1{
+    font-size:52px;
+    line-height:65px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    color:#cccccc;
+    margin-bottom:25px;
+}
+
+.btn2{
+    background:#A259FF;
+    border:none;
+    padding:12px 24px;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+    margin-bottom:35px;
+}
+
+/* ================= STATS ================= */
+.stats{
+    display:flex;
+    gap:40px;
+    align-items:center;
+}
+
+.stats strong{
+    display:block;
+    font-size:22px;
+}
+
+.stats span{
+    color:#aaa;
+    font-size:14px;
+}
+
+/* ================= CARD ================= */
+.space-card{
+    background:#3B3B3B;
+    padding:15px;
+    border-radius:15px;
+    width:200px;
+    display: flex;
+    flex-direction: column;
+    height: 350px;
+    width: 500px
+}
+
+.space-card img{
+    width:100%;
+    border-radius:12px;
+    margin-bottom:10px;
+}
+
+.space-card h3{
+    font-size:16px;
+    margin-bottom:5px;
+}
